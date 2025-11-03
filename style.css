@@ -1,0 +1,42 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #1a1a2e, #162447);
+    color: #fff;
+    text-align: center;
+    transition: all 0.5s ease;
+}
+
+.hidden { display: none; }
+
+input, textarea {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #e94560;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d65a6b;
+}
+
+#loginPanel, #adminPanel, #employeePanel {
+    margin: 50px auto;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.05);
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
